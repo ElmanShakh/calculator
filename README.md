@@ -2,8 +2,6 @@
 
 A simple calculator built with vanilla JavaScript.
 
-![Calculator screenshot](screenshot.png)
-
 ## Tech stack
 
 * JavaScript
