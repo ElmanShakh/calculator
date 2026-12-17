@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Calculator" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="/images/favicon.png" />
+    <title>Calculator</title>
+  </head>
+  <body>
+    <div class="calculator">
+      <div class="calculator__display">
+        <div class="calculator__display-prev"></div>
+        <div class="calculator__display-current"></div>
+      </div>
+      <button
+        type="button"
+        class="calculator__history-button calculator__control-button"
+      >
+        History
+      </button>
+      <button
+        type="button"
+        class="calculator__AC-button calculator__control-button"
+      >
+        AC
+      </button>
+      <button
+        type="button"
+        class="calculator__DEL-button calculator__control-button"
+      >
+        DEL
+      </button>
+      
+      <button type="button" class="calculator__operation-button">÷</button>
+      <button type="button" class="calculator__number-button">7</button>
+      <button type="button" class="calculator__number-button">8</button>
+      <button type="button" class="calculator__number-button">9</button>
+      <button type="button" class="calculator__operation-button">*</button>
+      <button type="button" class="calculator__number-button">4</button>
+      <button type="button" class="calculator__number-button">5</button>
+      <button type="button" class="calculator__number-button">6</button>
+      <button type="button" class="calculator__operation-button">+</button>
+      <button type="button" class="calculator__number-button">1</button>
+      <button type="button" class="calculator__number-button">2</button>
+      <button type="button" class="calculator__number-button">3</button>
+      <button type="button" class="calculator__operation-button">-</button>
+      <button type="button" class="calculator__number-button">.</button>
+      <button type="button" class="calculator__number-button">0</button>
+      <button type="button" class="calculator__equals-btn span-two">=</button>
+
+      <div class="popup">
+        <div class="popup__content">
+          <div class="popup__btns-container">
+            <button type="button" class="popup__btns popup__clear-button">
+              Clear
+            </button>
+            <button type="button" class="popup__btns popup__close-btn">
+              Close
+            </button>
+          </div>
+          <ul class="list"></ul>
+        </div>
+      </div>
+    </div>
+
+    <template id="calculator__history">
+      <li class="calculator__history-item">
+        <span class="calculator__history-item-textArea"></span>
+      </li>
+    </template>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
